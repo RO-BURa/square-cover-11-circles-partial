@@ -23,6 +23,7 @@ the covering radius grows only quadratically on a 9-dimensional cone of directio
 | 항목 | 상태 | 파일 |
 |---|---|---|
 | C* 와 r* 의 정확한 정의, 존재·유일 | 확인 (Krawczyk, 50자리 구간) | `src/krawczyk.py`, `results/krawczyk.log` |
+| r*² 의 최소다항식 (정수 계수 44차, r* 는 88차 대수적 수) | 소거 계산 + 400자리 값으로 인수 확인 | `results/minpoly_r_squared.txt`, `work/minpoly_step*.py` |
 | r₁₁ ≤ r* | 확인 (보로노이 후보 385개 + 모서리 4개, 실패 0) | `src/upper.py`, `results/upper.log` |
 | 국소 최적성 (±1.5×10⁻⁴) | 확인 (구조 타당성 + 헤세 양의 정부호) | `src/local.py`, `src/hd.py`, `results/local.log` |
 | 전역 최적성 r₁₁ = r* | **미해결** | `PROOF.md` 4절 |
