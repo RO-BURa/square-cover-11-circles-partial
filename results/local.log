@@ -1,0 +1,3 @@
+delta 0.00015
+structure (14 items valid, min margin): (True, 0.039106751013672274)
+Hessian PD via Taylor (ok, s): (True, 0.027891769747553592)

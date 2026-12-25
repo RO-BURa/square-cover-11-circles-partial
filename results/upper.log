@@ -1,0 +1,6 @@
+corner 0 nearest 2 |d - r*| < 1.02e-48
+corner 1 nearest 3 |d - r*| < 1.02e-48
+corner 2 nearest 7 |d - r*| < 1.02e-48
+corner 3 nearest 8 |d - r*| < 1.02e-48
+{'outside': 137, 'notvor': 228, 'less': 6, 'active': 14, 'fail': 0} max non-active value^2 = 0.039460817629  r*^2 = 0.0451630572661
+UPPER OK
